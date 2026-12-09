@@ -5,85 +5,111 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Confirm Hotel Booking - TravelGo</title>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
-  <style>
+ <style>
     body {
-      background: #f0f5ff;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(to right, #f0f4ff, #ffeecf);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .container {
-      max-width: 650px;
-      margin: 60px auto;
-      background: white;
-      padding: 35px 30px;
-      border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      background-color: rgba(255, 255, 255, 0.95);
+      max-width: 600px;
+      width: 90%;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(4px);
+      animation: fadeIn 0.6s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     h2 {
-      color: #004aad;
-      margin-bottom: 24px;
       text-align: center;
-      font-weight: 600;
+      color: #004aad;
+      margin-bottom: 30px;
+      font-size: 26px;
+      font-weight: 700;
     }
 
     .detail-list {
       list-style: none;
       padding: 0;
-      font-size: 16px;
+      margin-bottom: 30px;
     }
 
     .detail-list li {
-      margin-bottom: 12px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #eee;
-    }
-
-    .detail-label {
-      font-weight: 600;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+      font-size: 1.05em;
       color: #333;
     }
 
-    .total {
-      margin-top: 20px;
-      font-size: 18px;
+    .detail-list li strong {
+      color: #004aad;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .btn-confirm,
+    .btn-back {
+      padding: 12px 26px;
+      border: none;
+      border-radius: 10px;
+      font-size: 1em;
       font-weight: 600;
-      color: #2e7d32;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
     }
 
     .btn-confirm {
-      display: block;
-      width: 100%;
-      background-color: #28a745;
+      background: linear-gradient(to right, #28a745, #34c759);
       color: white;
-      padding: 12px;
-      border: none;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: bold;
-      margin-top: 25px;
-      transition: background 0.3s ease;
     }
 
     .btn-confirm:hover {
-      background-color: #218838;
+      background: linear-gradient(to right, #218838, #2faa52);
+      transform: scale(1.05);
     }
 
-    @media screen and (max-width: 576px) {
+    .btn-back {
+      background: linear-gradient(to right, #007bff, #3399ff);
+      color: white;
+      text-decoration: none;
+    }
+
+    .btn-back:hover {
+      background: linear-gradient(to right, #0056b3, #2f85ff);
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 600px) {
       .container {
-        margin: 30px 20px;
         padding: 25px 20px;
+        margin: 20px;
       }
 
-      .detail-list li {
-        font-size: 15px;
-      }
-
-      h2 {
-        font-size: 22px;
+      .btn-confirm, .btn-back {
+        width: 100%;
+        text-align: center;
       }
     }
   </style>
+
 </head>
 <body>
   <div class="container">

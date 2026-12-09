@@ -9,21 +9,23 @@
             margin: 0;
             padding: 0;
             font-family: 'Segoe UI', sans-serif;
-            background: #f3f8ff;
+            background: url('/static/images/dashboard.jpg') no-repeat center center fixed;
+            background-size: cover;
             color: #333;
         }
 
         header {
-            background-color: #004aad;
-            color: white;
+            background-color: #d8cdc4f2;
+            color: #9e9797;
             padding: 20px 40px;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            box-shadow: 0 4px 12px lab(31.55% 0.41 0.14 / 0.875);
         }
 
         header h1 {
-            font-size: 26px;
+            font-size: 28px;
             margin: 0;
         }
 
@@ -36,207 +38,166 @@
         }
 
         header nav a:hover {
-            color: #ffdd57;
+            color: hsl(30, 3%, 12%);
         }
 
         .container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 30px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-        }
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
 
         .welcome-section {
             text-align: center;
             margin-bottom: 30px;
             padding-bottom: 20px;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid hsl(0, 33%, 95%);
         }
 
         .welcome-section h2 {
-            color: #004aad;
+            color: hsl(180, 2%, 9%);
             font-size: 32px;
-            margin-bottom: 10px;
-        }
-
-        .welcome-section p {
-            font-size: 1.1em;
-            color: #555;
         }
 
         .booking-options {
             display: flex;
-            justify-content: space-between;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 20px;
-            flex-wrap: wrap;
-            margin-bottom: 30px;
+            margin: 30px 0;
         }
 
-        .booking-options a {
-            text-decoration: none;
-            flex: 1 1 22%;
-            min-width: 150px;
-        }
+       .booking-options .option-card {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 25px 20px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-        .option-card {
-            background-color: #fff;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-        }
+.booking-options .option-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
 
-        .option-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
-        }
+.booking-options .option-card img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
 
-        .option-card img {
-            width: 80px;
-            height: 80px;
-            object-fit: contain;
-            margin-bottom: 10px;
+.booking-options .option-card span{
+    font-weight: 600;
+    color: #56585c;
+    font-size: 1.1em;
+}
+.booking-list h3 {
+        text-align: center;
+        color: #707173;
+        margin-bottom: 25px;
+        font-size: 24px;
+}
+.booking-card{
+      background-color: #fff;
+        border: 1px solid #ccc;
+        border-left: 6px solid #5e6064;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: box-shadow 0.3s;
+}
+.booking-card:hover{
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+        .booking-info h4{
+            color: #686a6d;
         }
-
-        .option-card span {
-            font-weight: bold;
-            color: #004aad;
-            font-size: 1.1em;
-            text-align: center;
-        }
-
-        .booking-list h3 {
-            color: #004aad;
-            margin-bottom: 20px;
-            font-size: 24px;
-            text-align: center;
-        }
-
-        .booking-card {
-            border: 1px solid #e0e0e0;
-            border-radius: 10px;
-            padding: 20px;
-            margin-bottom: 15px;
-            background-color: #f9f9f9;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .booking-info {
-            flex: 3;
-            text-align: left;
-            min-width: 250px;
-        }
-
-        .booking-info h4 {
-            color: #004aad;
-            margin-bottom: 5px;
-            font-size: 1.2em;
-        }
-
         .booking-info p {
-            margin: 2px 0;
-            color: #555;
+            margin: 4px 0;
             font-size: 0.95em;
+            color: #444;
         }
 
-        .booking-actions {
-            flex: 1;
-            text-align: right;
-            min-width: 120px;
-        }
-
-        .booking-actions .total-price {
-            font-size: 1.4em;
-            font-weight: bold;
+.booking-actions {
+        text-align: right;
+}
+        .total-price {
+            font-size: 1.3em;
             color: #28a745;
-            margin-bottom: 10px;
+            font-weight: bold;
         }
-
         .cancel-btn {
             background-color: #dc3545;
             color: white;
             padding: 8px 15px;
             border: none;
             border-radius: 5px;
-            cursor: pointer;
+            margin-top: 10px;
             font-weight: 600;
             transition: background-color 0.3s;
         }
-
         .cancel-btn:hover {
             background-color: #c82333;
         }
-
         .no-bookings {
             text-align: center;
             padding: 30px;
+            background-color: #f1f1f1;
+            border-radius: 12px;
             font-size: 1.1em;
-            color: #777;
-            background: #f9f9f9;
-            border-radius: 10px;
-            border: 1px dashed #e0e0e0;
+            color: #666;
         }
-
-        footer {
-            background-color: #003380;
-            color: white;
-            text-align: center;
-            padding: 20px 40px;
-            font-size: 0.9em;
-            margin-top: 50px;
-        }
-
         .flash-message {
-            padding: 10px 20px;
+            padding: 12px 20px;
             margin-bottom: 20px;
             border-radius: 8px;
             font-weight: bold;
         }
+        .flash-message.success { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .flash-message.error { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+        .flash-message.info { background-color: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
 
-        .flash-message.success {
-            background-color: #d4edda;
-            color: #155724;
-            border: 1px solid #c3e6cb;
-        }
-
-        .flash-message.error {
-            background-color: #f8d7da;
-            color: #721c24;
-            border: 1px solid #f5c6cb;
-        }
-
-        .flash-message.info {
-            background-color: #d1ecf1;
-            color: #0c5460;
-            border: 1px solid #bee5eb;
+        footer {
+            background-color: #d6d9dff2;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
         }
 
         @media (max-width: 768px) {
-            .booking-options {
-                flex-direction: row;
-                gap: 15px;
+            .booking-card {
+                flex-direction: column;
+                align-items: flex-start;
             }
-
-            .booking-options a {
-                flex: 1 1 45%;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .booking-options a {
-                flex: 1 1 100%;
+            .booking-actions {
+                width: 100%;
+                margin-top: 10px;
+                text-align: left;
             }
         }
     </style>
+
 </head>
 <body>
     <header>
@@ -265,25 +226,25 @@
         <div class="booking-options">
             <a href="/bus">
                 <div class="option-card">
-                    <img src="https://placehold.co/80x80/007bff/ffffff?text=Bus" alt="Bus">
+                    <img src="/static/images/bus.jpg" alt="Bus">
                     <span>Bus</span>
                 </div>
             </a>
             <a href="/train">
                 <div class="option-card">
-                    <img src="https://placehold.co/80x80/004aad/ffffff?text=Train" alt="Train">
+                    <img src="/static/images/train-icon.jpeg" alt="Train">
                     <span>Train</span>
                 </div>
             </a>
             <a href="/flight">
                 <div class="option-card">
-                    <img src="https://placehold.co/80x80/28a745/ffffff?text=Flight" alt="Flight">
+                    <img src="/static/images/flight.jpg" alt="Flight">
                     <span>Flight</span>
                 </div>
             </a>
             <a href="/hotel">
                 <div class="option-card">
-                    <img src="https://placehold.co/80x80/ffc107/ffffff?text=Hotel" alt="Hotel">
+                    <img src="/static/images/hotel.jpg" alt="Hotel">
                     <span>Hotel</span>
                 </div>
             </a>
@@ -320,33 +281,47 @@
                                 <p><strong>Seats:</strong> {{ booking.seats_display }}</p>
                                 <p><strong>Passengers:</strong> {{ booking.num_persons }}</p>
                             {% elif booking.booking_type == 'flight' %}
-                                <p><strong>Flight:</strong> {{ booking.airline }} {{ booking.flight_number }}</p>
-                                <p><strong>Route:</strong> {{ booking.source }} → {{ booking.destination }}</p>
-                                <p><strong>Date:</strong> {{ booking.travel_date }}</p>
-                                <p><strong>Departure:</strong> {{ booking.departure_time }}</p>
-                                <p><strong>Arrival:</strong> {{ booking.arrival_time }}</p>
-                                <p><strong>Passengers:</strong> {{ booking.num_persons }}</p>
-                            {% endif %}
-                            <p><strong>Booked On:</strong> {{ booking.booking_date.split('T')[0] }}</p>
-                        </div>
-                        <div class="booking-actions">
-                            <div class="total-price">₹{{ "{:,.2f}".format(booking.total_price) }}</div>
-                            <form action="/cancel_booking" method="POST" onsubmit="return confirm('Are you sure you want to cancel this booking?');">
-                                <input type="hidden" name="booking_id" value="{{ booking.booking_id }}">
-                                <input type="hidden" name="booking_date" value="{{ booking.booking_date }}">
-                                <button type="submit" class="cancel-btn">Cancel Booking</button>
-                            </form>
-                        </div>
-                    </div>
+    <p><strong>Flight:</strong> {{ booking.airline }} {{ booking.flight_number }}</p>
+    <p><strong>Route:</strong> {{ booking.source }} → {{ booking.destination }}</p>
+    <p><strong>Date:</strong> {{ booking.travel_date }}</p>
+    <p><strong>Departure:</strong> {{ booking.departure_time }}</p>
+    <p><strong>Arrival:</strong> {{ booking.arrival_time }}</p>
+    <p><strong>Passengers:</strong> {{ booking.num_persons }}</p>
+{% endif %}<p><strong>Booked On:</strong>
+{{ booking.booking_date.split('T')[0] }}
+</p>
+</div>
+
+<div class="booking-actions">
+
+    <div class="total-price">
+        ₹{{ "{:,.2f}".format(booking.total_price) }}
+    </div>
+
+    <form action="{{ url_for('cancel_booking') }}"
+          method="POST"
+          onsubmit="return confirm('Are you sure you want to cancel this booking?');">
+
+        <input type="hidden"
+               name="booking_id"
+               value="{{ booking._id }}">
+
+        <button type="submit" class="cancel-btn">
+            Cancel Booking
+        </button>
+
+    </form>
+
+</div>
+</div>
                 {% endfor %}
             {% else %}
                 <p class="no-bookings">You have no bookings yet. Start by searching for a trip!</p>
             {% endif %}
         </div>
     </div>
-
-    <footer>
-        &copy; 2025 TravelGo. All rights reserved.
-    </footer>
+<footer>
+    &copy; 2025 TravelGo. All rights reserved.
+</footer>
 </body>
 </html>

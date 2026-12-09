@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+venv/
+venv_new/
+travel_env/
+
+__pycache__/
+*.pyc
