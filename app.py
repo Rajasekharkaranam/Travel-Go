@@ -48,14 +48,17 @@ app = Flask(__name__)
 
 app.secret_key = os.getenv("FLASK_SECRET_KEY")
 
-MONGO_URI = os.getenv("MONGO_URI")
+
+MONGO_URI = os.getenv("MONGO_URI", "").strip()
+
 client = MongoClient(MONGO_URI)
 
-db = client['travel_booking_db']
+db = client["travel_booking_db"]
 
-users_collection = db['users']
-trains_collection = db['trains']
-bookings_collection = db['bookings']
+users_collection = db["users"]
+trains_collection = db["trains"]
+bookings_collection = db["bookings"]
+
 
 
 try:
